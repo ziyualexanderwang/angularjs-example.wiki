@@ -18,6 +18,8 @@ Instead of long, complex CSS selectors, it’s best to (whenever possible) style
 
 ### Depth of Applicability
 
+https://smacss.com/book/applicability
+
 A typical block of CSS that you might find on a web site
 
 ```
@@ -39,3 +41,64 @@ There are two particular concerns with the example CSS:
 
 * I am relying heavily on a defined HTML structure.
 * The depth of HTML to which the selectors apply is too deep.
+
+Instead of 
+
+```
+Duplication of rules
+
+#sidebar div, #footer div {
+    border: 1px solid #333;
+}
+
+#sidebar div h3, #footer div h3 { 
+    margin-top: 5px;
+}
+
+#sidebar div ul, #footer div ul {
+    margin-bottom: 5px; 
+} 
+```
+
+We should use
+```
+.pod {
+    border: 1px solid #333;
+}
+
+.pod > h3 { 
+    margin-top: 5px;
+}
+
+.pod > ul {
+    margin-bottom: 5px; 
+} 
+```
+
+And instead of 
+```
+Duplication of rules
+
+.pod > ul, .pod > ol, .pod > div {
+    margin-bottom: 5px; 
+} 
+```
+
+We should use
+```
+Simplifying with a class
+
+.pod-body {
+    margin-bottom: 5px; 
+}
+
+An example Mustache template
+<div class="pod">
+    <h3>{{heading}}</h3>
+    <ul class="pod-body">
+        {{#items}}
+        <li>{{item}}</li>
+        {{/items}}
+    </ul>
+</div> 
+```
