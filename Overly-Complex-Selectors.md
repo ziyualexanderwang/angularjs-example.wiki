@@ -1,4 +1,3 @@
-# Overly Complex Selectors
 
 https://www.smashingmagazine.com/2012/04/decoupling-html-from-css/
 https://smacss.com/book/categorizing
