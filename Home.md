@@ -15,3 +15,27 @@ Instead of long, complex CSS selectors, it’s best to (whenever possible) style
 /* Good */
 .submenu { }
 ```
+
+### Depth of Applicability
+
+A typical block of CSS that you might find on a web site
+
+```
+How we tightly couple our CSS to our HTML
+#sidebar div {
+    border: 1px solid #333;
+}
+
+#sidebar div h3 { 
+    margin-top: 5px;
+}
+
+#sidebar div ul {
+    margin-bottom: 5px; 
+}
+```
+
+There are two particular concerns with the example CSS:
+
+* I am relying heavily on a defined HTML structure.
+* The depth of HTML to which the selectors apply is too deep.
