@@ -1,5 +1,6 @@
 # Decoupling your html, css, javascript
 
+https://www.smashingmagazine.com/2012/04/decoupling-html-from-css/
 https://philipwalton.com/articles/decoupling-html-css-and-javascript/
 
 ### Overly Complex Selectors
