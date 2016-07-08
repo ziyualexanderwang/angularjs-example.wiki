@@ -6,3 +6,4 @@ https://philipwalton.com/articles/decoupling-html-css-and-javascript/
 
 ### [Overly Complex Selectors](https://github.com/ziyualexanderwang/angularjs-example/wiki/Overly-Complex-Selectors)
 
+### [Reduce the Depth of Applicability](https://github.com/ziyualexanderwang/angularjs-example/wiki/Reduce-the-Depth-of-Applicability)
