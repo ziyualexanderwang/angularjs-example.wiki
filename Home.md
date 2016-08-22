@@ -1,3 +1,7 @@
+# Use angular.extend() to replace vm?
+
+https://toddmotto.com/a-better-way-to-scope-angular-extend-no-more-vm-this/
+
 # Decoupling your html, css, javascript
 
 https://www.smashingmagazine.com/2012/04/decoupling-html-from-css/
