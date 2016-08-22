@@ -1,4 +1,4 @@
-# Use angular.extend() to replace vm?
+# Use angular.extend to replace vm?
 
 https://toddmotto.com/a-better-way-to-scope-angular-extend-no-more-vm-this/
 
