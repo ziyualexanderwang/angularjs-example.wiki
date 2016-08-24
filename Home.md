@@ -17,4 +17,8 @@ https://philipwalton.com/articles/decoupling-html-css-and-javascript/
 
 # Learning
 
-display flex (IE10, safari6.1+): https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+### Display flex (IE10, safari6.1+): https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+### px or em or pt or %: px(pixels) is absolute units, em depends on font size, pt(points) is for print 
+https://www.w3.org/Style/Examples/007/units.en.html
+https://css-tricks.com/css-font-size/
