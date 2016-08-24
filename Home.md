@@ -17,4 +17,4 @@ https://philipwalton.com/articles/decoupling-html-css-and-javascript/
 
 # Learning
 
-display flex: https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+display flex (IE10, safari6.1+): https://css-tricks.com/snippets/css/a-guide-to-flexbox/
