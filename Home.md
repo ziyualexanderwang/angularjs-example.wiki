@@ -25,3 +25,6 @@ https://www.w3.org/Style/Examples/007/units.en.html
 https://css-tricks.com/css-font-size/
 
 http://davidbcalhoun.com/2010/does-it-still-make-sense-to-use-em-rather-than-px/
+
+### Centering in CSS
+https://css-tricks.com/centering-css-complete-guide/
