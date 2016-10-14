@@ -28,3 +28,6 @@ http://davidbcalhoun.com/2010/does-it-still-make-sense-to-use-em-rather-than-px/
 
 ### Centering in CSS
 https://css-tricks.com/centering-css-complete-guide/
+
+### Single Exit Point
+http://www.tomdalling.com/blog/coding-tips/coding-tip-have-a-single-exit-point/
