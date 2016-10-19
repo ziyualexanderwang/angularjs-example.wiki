@@ -34,3 +34,6 @@ http://www.tomdalling.com/blog/coding-tips/coding-tip-have-a-single-exit-point/
 
 ### Method names rule
 http://www.itiseezee.com/?p=83
+
+### Memory leaks of Javascript
+https://auth0.com/blog/four-types-of-leaks-in-your-javascript-code-and-how-to-get-rid-of-them/
