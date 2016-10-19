@@ -31,3 +31,6 @@ https://css-tricks.com/centering-css-complete-guide/
 
 ### Single Exit Point
 http://www.tomdalling.com/blog/coding-tips/coding-tip-have-a-single-exit-point/
+
+### Method names rule
+http://www.itiseezee.com/?p=83
