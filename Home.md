@@ -39,3 +39,6 @@ http://www.itiseezee.com/?p=83
 https://auth0.com/blog/four-types-of-leaks-in-your-javascript-code-and-how-to-get-rid-of-them/
 
 http://info.meteor.com/blog/an-interesting-kind-of-javascript-memory-leak
+
+### Explaining JavaScript Scope And Closures
+https://robertnyman.com/2008/10/09/explaining-javascript-scope-and-closures/
