@@ -45,5 +45,7 @@ https://robertnyman.com/2008/10/09/explaining-javascript-scope-and-closures/
 
 ### ES6 as Angular 1.x Directives
 http://stackoverflow.com/questions/28620479/using-es6-classes-as-angular-1-x-directives
+
 http://www.michaelbromley.co.uk/blog/350/exploring-es6-classes-in-angularjs-1-x#_section-factories
+
 http://blog.thoughtram.io/angularjs/es6/2015/01/23/exploring-angular-1.3-using-es6.html
