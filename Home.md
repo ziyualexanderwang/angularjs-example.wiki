@@ -42,3 +42,7 @@ http://info.meteor.com/blog/an-interesting-kind-of-javascript-memory-leak
 
 ### Explaining JavaScript Scope And Closures
 https://robertnyman.com/2008/10/09/explaining-javascript-scope-and-closures/
+
+### ES6 as Angular 1.x Directives
+http://stackoverflow.com/questions/28620479/using-es6-classes-as-angular-1-x-directives
+http://www.michaelbromley.co.uk/blog/350/exploring-es6-classes-in-angularjs-1-x#_section-factories
