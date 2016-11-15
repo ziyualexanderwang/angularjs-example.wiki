@@ -57,3 +57,6 @@ https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/Spread_
 
 ### ES6 Arrow Function
 http://exploringjs.com/es6/ch_arrow-functions.html
+
+### ES6 Airbnb JavaScript Style Guide
+https://github.com/airbnb/javascript#functions
