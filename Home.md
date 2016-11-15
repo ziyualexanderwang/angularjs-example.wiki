@@ -54,3 +54,6 @@ http://blog.thoughtram.io/angularjs/es6/2015/01/23/exploring-angular-1.3-using-e
 https://medium.com/ecmascript-2015/default-rest-spread-f3ab0d2e0a5e#.ugpd38kn8
 
 https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/Spread_operator
+
+### ES6 Arrow Function
+http://exploringjs.com/es6/ch_arrow-functions.html
