@@ -60,3 +60,10 @@ http://exploringjs.com/es6/ch_arrow-functions.html
 
 ### ES6 Airbnb JavaScript Style Guide
 https://github.com/airbnb/javascript#functions
+
+### About Promise
+https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html
+
+http://www.datchley.name/promise-patterns-anti-patterns/#3deferredantipattern
+
+http://taoofcode.net/promise-anti-patterns/
