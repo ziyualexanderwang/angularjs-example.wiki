@@ -67,3 +67,6 @@ https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html
 http://www.datchley.name/promise-patterns-anti-patterns/#3deferredantipattern
 
 http://taoofcode.net/promise-anti-patterns/
+
+### Font End Microservices ?
+https://technologyconversations.com/2015/08/09/including-front-end-web-components-into-microservices/
