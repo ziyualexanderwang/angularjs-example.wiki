@@ -70,3 +70,5 @@ http://taoofcode.net/promise-anti-patterns/
 
 ### Font End Microservices ?
 https://technologyconversations.com/2015/08/09/including-front-end-web-components-into-microservices/
+
+https://dzone.com/articles/building-a-web-frontend-with-microservices-and-ngi
